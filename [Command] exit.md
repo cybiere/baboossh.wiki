@@ -1,5 +1,5 @@
 Close workspace and exit BabooSSH.
 
-# Subcommands :
+# Subcommands
 
 There are no subcommands.

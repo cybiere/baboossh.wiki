@@ -1,6 +1,6 @@
 Manage [host objects]([Object]-Host).
 
-# Subcommands :
+# Subcommands
 
 If no subcommand is provided, the default behaviour is `list`.
 

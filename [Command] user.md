@@ -1,6 +1,6 @@
 Manage [user objects]([Object]-User).
 
-# Subcommands :
+# Subcommands
 
 If no subcommand is provided, the default behaviour is `list`.
 
@@ -9,5 +9,9 @@ If no subcommand is provided, the default behaviour is `list`.
 List users in workspace in a tabular view.
 
 ## `add <name>`
+
+### Arguments
+
+ - `<name>`: a string
 
 Add user `<name>` to the workspace.

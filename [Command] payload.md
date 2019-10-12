@@ -1,6 +1,6 @@
 Manage [payloads](payloads).
 
-# Subcommands :
+# Subcommands
 
 If no subcommand is provided, the default behaviour is `list`.
 
