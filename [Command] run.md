@@ -18,14 +18,16 @@ Any connection which hasn't been tested and flagged as working will be ignored.
 
 # Examples
 
-```run SRV-WEB2 exec cat /etc/passwd
+```
+run SRV-WEB2 exec cat /etc/passwd
 ```
 
 Find a working connection to Host `SRV-WEB2` and run payload `exec` with parameters `cat /etc/passwd`
 
 ## Workspace options
 
-```set connection foo:#2@192.168.1.1:22
+```
+set connection foo:#2@192.168.1.1:22
 set payload shell
 run
 ```
@@ -34,7 +36,8 @@ Run payload `shell` on connection `foo:#2@192.168.1.1:22` if it is working.
 
 ## Spray
 
-```set user root
+```
+set user root
 set payload getfile
 set params /etc/shadow
 run
