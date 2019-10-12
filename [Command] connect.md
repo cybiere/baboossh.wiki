@@ -22,11 +22,17 @@ If `<connection>` is not provided, use the current [workspace options](workspace
 
 ## Verbosity
 
-`connect -v foo:#1@192.168.1.1:22`: Test connecting to Endpoint `192.168.1.1:22` with User `foo` and Creds `#1`, printing every pivot performed.
+```connect -v foo:#1@192.168.1.1:22
+```
+
+Test connecting to Endpoint `192.168.1.1:22` with User `foo` and Creds `#1`, printing every pivot performed.
 
 ## Gateway
 
-`connect -g 192.168.3.254:22 bar:#2@192.168.4.15:2222`: Test connecting to endpoint `192.168.4.15:2222` using `192.168.3.254:22` as a gateway.
+```connect -g 192.168.3.254:22 bar:#2@192.168.4.15:2222
+```
+
+Test connecting to endpoint `192.168.4.15:2222` using `192.168.3.254:22` as a gateway.
 
 BabooSSH will find an existing working [Connection]([Object]-Connection) to `192.168.3.254:22`, connect to it and using it as a gateway will try to connect to `bar:#2@192.168.4.15:2222`
 

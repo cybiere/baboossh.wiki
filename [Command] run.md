@@ -18,7 +18,10 @@ Any connection which hasn't been tested and flagged as working will be ignored.
 
 # Examples
 
-`run SRV-WEB2 exec cat /etc/passwd`: Find a working connection to Host `SRV-WEB2` and run payload `exec` with parameters `cat /etc/passwd`
+```run SRV-WEB2 exec cat /etc/passwd
+```
+
+Find a working connection to Host `SRV-WEB2` and run payload `exec` with parameters `cat /etc/passwd`
 
 ## Workspace options
 
