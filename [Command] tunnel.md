@@ -1,4 +1,4 @@
-Manage [tunnels](tunnel).
+Manage [tunnels](Tunnels).
 
 # Subcommands
 

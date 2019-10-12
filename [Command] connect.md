@@ -16,7 +16,7 @@ Test provided parameters validity to establish a connection.
 
 If `<connection>` is provided, test it is working, eventually forcing specified `<gateway>`.
 
-If `<connection>` is not provided, use the current [workspace options](workspace-options) to determine which [User]([Object]-User) and [Creds]([Object]-Creds) to connect to which [Endpoint]([Object]-Endpoint). If any of these option is not set, try every object in the workspace for the option until a connection is successfully established or all combinations are tested.
+If `<connection>` is not provided, use the current [workspace options](Workspace-options) to determine which [User]([Object]-User) and [Creds]([Object]-Creds) to connect to which [Endpoint]([Object]-Endpoint). If any of these option is not set, try every object in the workspace for the option until a connection is successfully established or all combinations are tested.
 
 # Examples
 

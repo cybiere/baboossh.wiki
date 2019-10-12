@@ -10,13 +10,13 @@ List credentials in workspace in a tabular view.
 
 ## `types`
 
-List available [credentials types](creds-types).
+List available [credentials types](Credentials-types).
 
 ## `add <type> [<values>...]`
 
 ### Arguments
 
- - `<type>`: a [credentials type](creds-types)
+ - `<type>`: a [credentials type](Credentials-types)
  - `[<values>...]`: depending on the credentials types.
 
 Add creds to workspace using `<type>` credentials type and provided `<values>...`.

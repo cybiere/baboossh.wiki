@@ -1,4 +1,4 @@
-Manage [payloads](payloads).
+Manage [payloads](Payloads).
 
 # Subcommands
 
