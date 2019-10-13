@@ -2,6 +2,8 @@ Welcome to the BabooSSH wiki!
 
 Here is the documentation about the tool, its features, commands, and objects.
 
+> Please note this documentation is a work in progress. Expect some broken links and future changes.
+
 # Install
 
 You must have Python 3 and pip3 installed.
