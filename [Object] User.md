@@ -17,6 +17,6 @@ Defined in `src/user.py`.
 
 ## Instance methods
 
- - `user.__init__(<name>)`: create a User object with the name `<name>`. Retrieve other information from database if existing.
- - `user.save()`: saves the User in the database, update if it already exists or insert and set its new `id` else.
+ - `user.__init__(<name>)`: Create a User object with the name `<name>`. Retrieve other information from database if existing.
+ - `user.save()`: Save the User in the database, update if it already exists or insert and set its new `id` else.
 
