@@ -92,6 +92,7 @@ Set newly discovered targets as active and try to connect:
  - [export]([Command]-export)
  - [help]([Command]-help)
  - [host]([Command]-host)
+ - [import]([Command]-import)
  - [path]([Command]-path)
  - [payload]([Command]-payload)
  - [run]([Command]-run)
