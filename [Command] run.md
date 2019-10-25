@@ -7,7 +7,7 @@ Run a payload on working connection.
 ## Arguments
 
  - `<target>`: A [Connection string]([Object]-Connection), an [Endpoint]([Object]-Endpoint) or a [Host]([Object]-Host).
- - `<payload>`: A [payload](Payloads) name.
+ - `<payload>`: A [payload]([Extensions]-payload) name.
  - `<parameters>`: Specified payload's parameters (if any).
 
 If `<target>` and `<payload>` are provided, find a working Connection to the target and run the `<payload>` with its `<parameters>`.

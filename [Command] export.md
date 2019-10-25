@@ -6,7 +6,7 @@ Export workspace data.
 
 ## Arguments
 
- - `<exporter>`: the [export extension](Export-extensions) to use.
+ - `<exporter>`: the [export extension]([Extensions]-export) to use.
  - `<param>`: Parameters to provide to the export extension.
 
 If  no `<exporter>` is provided, list available export extensions.

@@ -6,7 +6,7 @@ Import data in workspace.
 
 ## Arguments
 
- - `<importer>`: the [import extension](Import-extensions) to use.
+ - `<importer>`: the [import extension]([Extensions]-import) to use.
  - `<param>`: Parameters to provide to the import extension.
 
 If  no `<importer>` is provided, list available import extensions.

@@ -64,7 +64,7 @@ Once valid, a [connection]([Object]-connection) with the flag `Working` will be 
 [[img/home-quickstart-06-connection-list.png]]
 </p>
 
-Set a [payload](Payloads) and its parameters and run it:
+Set a [payload]([Extensions]-payload) and its parameters and run it:
 
 <p align="center">
 [[img/home-quickstart-07-set-payload-run.png]]
