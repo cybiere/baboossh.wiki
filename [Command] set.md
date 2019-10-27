@@ -1,4 +1,4 @@
-Manage active [options](Workspace-options):
+Manage active [options]([Object]-Workspace):
 
 # Subcommands
 

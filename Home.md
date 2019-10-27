@@ -40,7 +40,7 @@ Start by adding a [User]([Object]-User), its [Creds]([Object]-Creds) and an [End
 [[img/home-quickstart-02-add.png]]
 </p>
 
-Then [set]([Command]-set) these objects as [active options](Workspace-options). Notice how the prompt changes to indicate current active options:<
+Then [set]([Command]-set) these objects as [active options]([Object]-Workspace). Notice how the prompt changes to indicate current active options:<
 
 <p align="center">
 [[img/home-quickstart-03-set.png]]
@@ -58,7 +58,7 @@ If they are not valid, add new Users and Creds, set them as active and connect w
 [[img/home-quickstart-05-connect.png]]
 </p>
 
-Once valid, a [connection]([Object]-connection) with the flag `Working` will be available:
+Once valid, a [connection]([Object]-Connection) with the flag `Working` will be available:
 
 <p align="center">
 [[img/home-quickstart-06-connection-list.png]]

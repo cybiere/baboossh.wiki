@@ -1,4 +1,4 @@
-Manage [workspaces](Workspace).
+Manage [workspaces]([Object]-Workspace).
 
 # Subcommands
 
