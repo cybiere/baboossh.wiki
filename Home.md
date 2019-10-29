@@ -17,8 +17,10 @@ To install BabooSSH, simply clone its repository, then install its requirements 
 ```
 git clone https://github.com/cybiere/BabooSSH.git baboossh
 cd baboossh
-pip3 install -r requirements.txt
+pip3 install .
 ```
+
+You can now run BabooSSH with `baboossh` command.
 
 # Quick help
 
