@@ -17,3 +17,11 @@ List connections in workspace in a tabular view.
 
  - `connection list`: List all connections in workspace
  - `connection list working`: List working connections in workspace
+
+## `delete [<connection>]
+
+### Arguments
+
+ - `<connection>`: a connection string
+
+Delete `<connection>` from the workspace. If the deleted connection is the last to a given host, all [Paths]([Object]-Path) using this host will be deleted.

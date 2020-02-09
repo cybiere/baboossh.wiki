@@ -23,3 +23,11 @@ Close current workspace and open `<name>` workspace if it exists.
  - `<name>`: a string which constitues a valid folder name.
 
 Create new workspace `<name>` if not exists and set it as current workspace.
+
+## `delete <name>`
+
+### Arguments
+
+ - `<name>`: an existing workspace name
+
+Delete workspace `<name>`.

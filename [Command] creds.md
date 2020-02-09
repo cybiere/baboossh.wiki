@@ -36,3 +36,11 @@ Show the detail of a Creds object.
  - `<id>`: a Creds object ID.
 
 Edit the Creds object, depending on the credentials type.
+
+## `delete <id>`
+
+### Arguments
+
+ - `<id>`: a Creds object ID.
+
+Delete the Creds object, and recursively delete any [Connection]([Object]-Connection) using these creds.

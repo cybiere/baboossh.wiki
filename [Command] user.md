@@ -15,3 +15,11 @@ List users in workspace in a tabular view.
  - `<name>`: a string
 
 Add user `<name>` to the workspace.
+
+## `delete <name>`
+
+### Arguments
+
+ - `<name>`: an existing user name.
+
+Delete the User object from the workspace, and recursively delete any [Connection]([Object]-Connection) using this user.
