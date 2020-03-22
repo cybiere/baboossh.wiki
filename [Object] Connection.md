@@ -2,6 +2,12 @@ The Connection object is used to represent a triplet [Endpoint]([Object]-Endpoin
 
 Defined in `src/connection.py`.
 
+# Connection string
+
+In the interface, a command can be represented with a string using the syntax :
+
+`<user>:<credsId>@<ip>:<port>`
+
 # Attributes
 
  - `id`: a unique numerical identificator. Available only when the connection in saved in the database, else `None`.
