@@ -1,4 +1,4 @@
-Test provided parameters validity to establish a connection.
+Test provided parameters validity to establish a connection. If a connection is established, identifies the targeted [endpoint]([Object]-Endpoint)'s [Host]([Object]-Host).
 
 # Syntax
 

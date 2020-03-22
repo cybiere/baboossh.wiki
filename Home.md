@@ -10,14 +10,10 @@ Here is the documentation about the tool, its features, commands, and objects.
 
 # Install
 
-You must have Python 3 and pip3 installed.
-
-To install BabooSSH, simply clone its repository, then install its requirements :
+You can install BabooSSH latest release from pip :
 
 ```
-git clone https://github.com/cybiere/BabooSSH.git baboossh
-cd baboossh
-pip3 install .
+pip3 install baboossh
 ```
 
 You can now run BabooSSH with `baboossh` command.
@@ -42,7 +38,7 @@ Start by adding a [User]([Object]-User), its [Creds]([Object]-Creds) and an [End
 [[img/home-quickstart-02-add.png]]
 </p>
 
-Then [set]([Command]-set) these objects as [active options]([Object]-Workspace). Notice how the prompt changes to indicate current active options:<
+Then [set]([Command]-set) these objects as [active options]([Object]-Workspace). Notice how the prompt changes to indicate current active options:
 
 <p align="center">
 [[img/home-quickstart-03-set.png]]

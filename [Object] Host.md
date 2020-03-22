@@ -6,6 +6,8 @@ As a machine can have several network interfaces, and SSH services listenning on
 
 The criteria used are stored in the object attributes, see below. Each of these criteria is not perfect to determine a machine unicity, but the combination of all should be sufficient to get a usable differenciation between hosts.
 
+A host is automatically created after a successful [connect]([Command]-Connect) on an [Endpoints]([Object]-Endpoint).
+
 # Attributes
 
  - `id`: a unique numerical identificator. Available only when the host in saved in the database, else `None`.
